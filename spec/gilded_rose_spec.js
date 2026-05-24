@@ -37,6 +37,12 @@ it("5. Aged Brie increases in quality", function() {
     shop.updateQuality();
     expect(shop.items[0].quality).toBe(12);
   })
+
+  it("7. Aged Brie quality never exceeds 50", function() {
+    const shop = new Shop([new Item("Aged Brie", 5, 50)]);
+    shop.updateQuality();
+    expect(shop.items[0].quality).toBe(50);
+  });
  
 
 });
