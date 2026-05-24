@@ -121,7 +121,7 @@ ____________________________________________________
             Quality: 50
 
 
-TC13 – Conjured item degrades twice as fast //in progress
+TC13 – Conjured item degrades twice as fast // done
 ____________________________________________________
   Input:    Name:    Conjured Mana Cake
             SellIn:  5
@@ -131,7 +131,7 @@ ____________________________________________________
             Quality: 18
 
 
-TC14 – Conjured item after Sell Date
+TC14 – Conjured item after Sell Date // in progress
 ____________________________________________________
   Input:    Name:    Conjured Mana Cake
             SellIn:  0
