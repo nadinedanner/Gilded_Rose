@@ -51,7 +51,7 @@ ____________________________________________________
             Quality: 12
 
 
-TC06 – Aged Brie quality never above 50 // in progress
+TC06 – Aged Brie quality never above 50 // done
 ____________________________________________________
   Input:    Name:    Aged Brie
             SellIn:  5
@@ -61,7 +61,7 @@ ____________________________________________________
             Quality: 50
 
 
-TC07 – Sulfuras never changes
+TC07 – Sulfuras never changes // in progress
 ____________________________________________________
   Input:    Name:    Sulfuras, Hand of Ragnaros
             SellIn:  0
