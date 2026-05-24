@@ -73,6 +73,12 @@ it("5. Aged Brie increases in quality", function() {
     shop.updateQuality();
     expect(shop.items[0].quality).toBe(23);
   });
+
+  it("13. Backstage pass quality drops to 0 after concert", function() {
+    const shop = new Shop([new Item("Backstage passes to a TAFKAL80ETC concert", 0, 40)]);
+    shop.updateQuality();
+    expect(shop.items[0].quality).toBe(0);
+  });
  
 
 });
