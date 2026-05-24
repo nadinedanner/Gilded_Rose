@@ -1,6 +1,13 @@
 
 describe("Gilded Rose", function() {
 
+  it("1. normal item decreases quality by 1", function() {
+    const shop = new Shop([new Item("Dexterity Vest", 10, 20)]);
+    shop.updateQuality();
+    expect(shop.items[0].quality).toBe(19);
+  });
+
+
 
  
 
