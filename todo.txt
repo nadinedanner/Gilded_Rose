@@ -21,7 +21,7 @@ ____________________________________________________
             Quality: 18
 
 
-TC03 – Quality never negative // in progress
+TC03 – Quality never negative // done
 ____________________________________________________
   Input:    Name:    Dexterity Vest
             SellIn:  5
@@ -31,7 +31,7 @@ ____________________________________________________
             Quality: 0
 
 
-TC04 – Aged Brie increases in quality
+TC04 – Aged Brie increases in quality // in progress
 ____________________________________________________
   Input:    Name:    Aged Brie
             SellIn:  5
