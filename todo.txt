@@ -141,7 +141,7 @@ ____________________________________________________
             Quality: 16
 
 
-TC15 – Conjured item quality never negative // in progress
+TC15 – Conjured item quality never negative // done
 ____________________________________________________
   Input:    Name:    Conjured Mana Cake
             SellIn:  0
@@ -151,7 +151,7 @@ ____________________________________________________
             Quality: 0
 
 
-TC16 – Normal Item sellIn decreases by 1
+TC16 – Normal Item sellIn decreases by 1 // in progress
 ____________________________________________________
   Input:    Name:    Dexterity Vest
             SellIn:  10
