@@ -31,7 +31,7 @@ ____________________________________________________
             Quality: 0
 
 
-TC04 – Aged Brie increases in quality // in progress
+TC04 – Aged Brie increases in quality // done
 ____________________________________________________
   Input:    Name:    Aged Brie
             SellIn:  5
@@ -41,7 +41,7 @@ ____________________________________________________
             Quality: 11
 
 
-TC05 – Aged Brie after Sell Date
+TC05 – Aged Brie after Sell Date // in progress
 ____________________________________________________
   Input:    Name:    Aged Brie
             SellIn:  0
