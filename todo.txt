@@ -11,7 +11,7 @@ ____________________________________________________
             Quality: 19
 
 
-TC02 – Normal Item after Sell Date //  in progress
+TC02 – Normal Item after Sell Date // done
 ____________________________________________________
   Input:    Name:    Dexterity Vest
             SellIn:  0
@@ -21,7 +21,7 @@ ____________________________________________________
             Quality: 18
 
 
-TC03 – Quality never negative
+TC03 – Quality never negative // in progress
 ____________________________________________________
   Input:    Name:    Dexterity Vest
             SellIn:  5
