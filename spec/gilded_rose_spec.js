@@ -86,6 +86,13 @@ it("5. Aged Brie increases in quality", function() {
     expect(shop.items[0].sellIn).toBe(4);
     expect(shop.items[0].quality).toBe(18);
   });
+
+   it("15. Conjured item degrades four times as fast after sell date", function() {
+    const shop = new Shop([new Item("Conjured Mana Cake", 0, 20)]);
+    shop.updateQuality();
+    expect(shop.items[0].sellIn).toBe(-1);
+    expect(shop.items[0].quality).toBe(16);
+  });
  
 
 });
