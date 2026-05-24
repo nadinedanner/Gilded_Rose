@@ -131,7 +131,7 @@ ____________________________________________________
             Quality: 18
 
 
-TC14 – Conjured item after Sell Date // in progress
+TC14 – Conjured item after Sell Date // done
 ____________________________________________________
   Input:    Name:    Conjured Mana Cake
             SellIn:  0
@@ -141,7 +141,7 @@ ____________________________________________________
             Quality: 16
 
 
-TC15 – Conjured item quality never negative
+TC15 – Conjured item quality never negative // in progress
 ____________________________________________________
   Input:    Name:    Conjured Mana Cake
             SellIn:  0
