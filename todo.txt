@@ -1,7 +1,7 @@
 TEST CASES – GILDED ROSE KATA
 
 
-TC01 – Normal Item
+TC01 – Normal Item // in progress
 ____________________________________________________
   Input:    Name:    Dexterity Vest
             SellIn:  10
