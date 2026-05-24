@@ -151,7 +151,7 @@ ____________________________________________________
             Quality: 0
 
 
-TC16 – Normal Item sellIn decreases by 1 // in progress
+TC16 – Normal Item sellIn decreases by 1 // done
 ____________________________________________________
   Input:    Name:    Dexterity Vest
             SellIn:  10
